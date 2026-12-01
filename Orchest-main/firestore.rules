@@ -1,0 +1,208 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function hasUserDoc() {
+      return signedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function userData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function role() {
+      return hasUserDoc() ? userData().role : null;
+    }
+
+    function isAdmin() {
+      return role() == 'admin';
+    }
+
+    function isTeacher() {
+      return role() == 'teacher';
+    }
+
+    function isTeacherActive() {
+      return isTeacher() && hasUserDoc() && userData().status == 'active';
+    }
+
+    function isStudent() {
+      return role() == 'student';
+    }
+
+    function isCounselor() {
+      return role() == 'student_counselor';
+    }
+
+    function myClassCode() {
+      return hasUserDoc() ? userData().classCode : null;
+    }
+
+    function teacherAssignedClasses() {
+      return hasUserDoc() ? userData().assignedClasses : null;
+    }
+
+    function counselorAssignedClasses() {
+      return hasUserDoc() ? userData().assignedClasses : null;
+    }
+
+    function teacherHasClass(code) {
+      return teacherAssignedClasses() != null && code in teacherAssignedClasses();
+    }
+
+    function isString(v) { return v is string; }
+    function isBool(v) { return v is bool; }
+
+    match /users/{uid} {
+      allow read: if signedIn() && (
+        isAdmin()
+        || request.auth.uid == uid
+        || (
+          isCounselor()
+          && resource.data.role == 'student'
+          && counselorAssignedClasses() != null
+          && resource.data.classCode in counselorAssignedClasses()
+        )
+      );
+      allow create: if signedIn() && (
+        isAdmin() ||
+        (request.auth.uid == uid && request.resource.data.role in ['student','teacher'])
+      )
+      && request.resource.data.get('aiUsageDate', null) == null
+      && request.resource.data.get('aiUsageCount', null) == null;
+      allow update: if signedIn() && (
+        isAdmin() ||
+        (
+          request.auth.uid == uid
+          && request.resource.data.role == resource.data.role
+          && request.resource.data.role in ['student','teacher','student_counselor']
+          && request.resource.data.get('assignedClasses', null) == resource.data.get('assignedClasses', null)
+          && request.resource.data.get('grade', null) == resource.data.get('grade', null)
+          && request.resource.data.get('classCode', null) == resource.data.get('classCode', null)
+          && request.resource.data.get('aiUsageDate', null) == resource.data.get('aiUsageDate', null)
+          && request.resource.data.get('aiUsageCount', null) == resource.data.get('aiUsageCount', null)
+        )
+      );
+      allow delete: if isAdmin();
+    }
+
+    match /clubs/{clubId} {
+      allow read: if signedIn();
+      allow write: if signedIn() && (isAdmin() || isCounselor());
+
+      match /announcements/{id} {
+        allow read: if signedIn();
+        allow write: if signedIn() && (isAdmin() || isCounselor());
+      }
+
+      match /events/{id} {
+        allow read: if signedIn();
+        allow write: if signedIn() && (isAdmin() || isCounselor());
+      }
+    }
+
+    match /club_applications/{id} {
+      allow read: if signedIn() && (isAdmin() || isCounselor() || resource == null || resource.data.uid == request.auth.uid);
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending';
+      allow update: if signedIn() && (isAdmin() || isCounselor());
+      allow delete: if signedIn() && (isAdmin() || isCounselor());
+    }
+
+    match /club_memberships/{id} {
+      allow read: if signedIn() && (isAdmin() || isCounselor() || resource == null || resource.data.uid == request.auth.uid);
+      allow write: if signedIn() && (isAdmin() || isCounselor());
+    }
+
+    match /class_timetables/{docId} {
+      allow read: if signedIn() && (
+        isAdmin() ||
+        (isStudent() && resource.data.classCode == myClassCode())
+      );
+      allow write: if isAdmin();
+    }
+
+    match /timetables/{uid} {
+      allow read, write: if signedIn() && (isAdmin() || request.auth.uid == uid);
+    }
+
+    match /activities/{id} {
+      allow read: if signedIn() && (
+        isAdmin() ||
+        (resource.data.userId == request.auth.uid) ||
+        (isStudent() && resource.data.classCode == myClassCode()) ||
+        (isTeacherActive() && (
+          resource.data.teacherId == request.auth.uid ||
+          teacherHasClass(resource.data.classCode)
+        ))
+      );
+
+      allow create: if signedIn() && (
+        isAdmin() ||
+        (request.resource.data.userId == request.auth.uid) ||
+        (isTeacherActive()
+          && request.resource.data.teacherId == request.auth.uid
+          && teacherHasClass(request.resource.data.classCode))
+      );
+
+      allow update, delete: if signedIn() && (
+        isAdmin() ||
+        (resource.data.userId == request.auth.uid) ||
+        (isTeacherActive() && resource.data.teacherId == request.auth.uid)
+      );
+    }
+
+    match /substitutions/{id} {
+      allow read: if signedIn() && (
+        isAdmin() ||
+        (isStudent() && resource.data.classCode == myClassCode()) ||
+        (resource.data.substituteTeacherId == request.auth.uid) ||
+        (resource.data.originalTeacherId == request.auth.uid)
+      );
+
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /notifications/{id} {
+      allow read: if signedIn() && (isAdmin() || resource.data.userId == request.auth.uid);
+      allow create: if signedIn() && (
+        isAdmin()
+        || (
+          isCounselor()
+          && request.resource.data.type == 'counselor_summon'
+          && request.resource.data.userId is string
+          && request.resource.data.title is string
+          && request.resource.data.body is string
+          && request.resource.data.createdAt is timestamp
+          && request.resource.data.read == false
+        )
+      );
+      allow update: if signedIn() && (isAdmin() || resource.data.userId == request.auth.uid);
+      allow delete: if isAdmin();
+    }
+
+    match /competitions/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /nominations/{id} {
+      allow read: if signedIn() && (isAdmin() || resource.data.userId == request.auth.uid);
+      allow create: if signedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAdmin();
+    }
+
+    match /settings/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

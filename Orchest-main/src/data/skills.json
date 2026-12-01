@@ -1,0 +1,918 @@
+{
+  "popular": [
+    {
+      "name": "Python",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "React",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "HTML",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "CSS",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Firebase",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Machine Learning",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Data Analysis",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Graphic Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "UI Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Figma",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Canva",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Video Editing",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Entrepreneurship",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Project Management",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Leadership",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Public Speaking",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Communication",
+      "category": "Communication & Soft Skills"
+    }
+  ],
+  "all": [
+    {
+      "name": "Python",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Java",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "C++",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "C#",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "PHP",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Go",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Rust",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "HTML",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "CSS",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "React",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Next.js",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Node.js",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Express.js",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Flutter",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "React Native",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Django",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Flask",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Laravel",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Git",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "GitHub",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "REST APIs",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "GraphQL",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "SQL",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "MySQL",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "MongoDB",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Firebase",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Supabase",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Docker",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Linux",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Responsive Design",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Web Development",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Mobile App Development",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Software Testing",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Debugging",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Responsive Web Design",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "API Integration",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "State Management",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Cloud Database Management",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Version Control",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "System Architecture",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Algorithm Design",
+      "category": "Programming & Development"
+    },
+    {
+      "name": "Machine Learning",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Deep Learning",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Data Analysis",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Data Visualization",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Data Cleaning",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Statistics",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Predictive Analytics",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Computer Vision",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Natural Language Processing",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Prompt Engineering",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "AI Model Training",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Neural Networks",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "TensorFlow",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "PyTorch",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Pandas",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "NumPy",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Power BI",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Tableau",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Excel Analytics",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Big Data",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Data Mining",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Research Analysis",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Data Processing & Parsing",
+      "category": "AI & Data Science"
+    },
+    {
+      "name": "Cybersecurity",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Ethical Hacking",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Network Security",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Information Security",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Penetration Testing",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Digital Forensics",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Risk Assessment",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Security Auditing",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Incident Response",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Cryptography",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Vulnerability Assessment",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Security Awareness",
+      "category": "Cybersecurity"
+    },
+    {
+      "name": "Graphic Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "UI Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "UX Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Figma",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Adobe Photoshop",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Adobe Illustrator",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Canva",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Brand Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Logo Design",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Motion Graphics",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Video Editing",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Adobe Premiere Pro",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "After Effects",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Photography",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Content Creation",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Storyboarding",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Wireframing",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Prototyping",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "UI/UX Prototyping",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Event Photography",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Photo Editing & Retouching",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Vector Illustration",
+      "category": "Design & Creativity"
+    },
+    {
+      "name": "Entrepreneurship",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Business Planning",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Business Development",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Project Management",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Strategic Planning",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Financial Analysis",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Budgeting",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Market Research",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Business Analytics",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Leadership",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Operations Management",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Sales",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Negotiation",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Customer Service",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Risk Management",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Student Leadership",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Logistics & Event Planning",
+      "category": "Business & Entrepreneurship"
+    },
+    {
+      "name": "Digital Marketing",
+      "category": "Marketing"
+    },
+    {
+      "name": "Social Media Marketing",
+      "category": "Marketing"
+    },
+    {
+      "name": "Content Marketing",
+      "category": "Marketing"
+    },
+    {
+      "name": "Email Marketing",
+      "category": "Marketing"
+    },
+    {
+      "name": "SEO",
+      "category": "Marketing"
+    },
+    {
+      "name": "SEM",
+      "category": "Marketing"
+    },
+    {
+      "name": "Google Ads",
+      "category": "Marketing"
+    },
+    {
+      "name": "Meta Ads",
+      "category": "Marketing"
+    },
+    {
+      "name": "Copywriting",
+      "category": "Marketing"
+    },
+    {
+      "name": "Brand Management",
+      "category": "Marketing"
+    },
+    {
+      "name": "Marketing Analytics",
+      "category": "Marketing"
+    },
+    {
+      "name": "Influencer Marketing",
+      "category": "Marketing"
+    },
+    {
+      "name": "Campaign Management",
+      "category": "Marketing"
+    },
+    {
+      "name": "Community Management",
+      "category": "Marketing"
+    },
+    {
+      "name": "Academic Writing",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Research Methods",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Literature Review",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Critical Thinking",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Report Writing",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Technical Writing",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Citation Management",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Survey Design",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Data Collection",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Presentation Skills",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Scientific Research",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Problem Solving",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Proposal Writing",
+      "category": "Research & Academic Skills"
+    },
+    {
+      "name": "Communication",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Public Speaking",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Teamwork",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Collaboration",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Time Management",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Adaptability",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Creativity",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Decision Making",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Conflict Resolution",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Active Listening",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Emotional Intelligence",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Networking",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Professionalism",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Work Ethic",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Self Management",
+      "category": "Communication & Soft Skills"
+    },
+    {
+      "name": "Microsoft Word",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Microsoft Excel",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Microsoft PowerPoint",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Google Docs",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Google Sheets",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Google Slides",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Notion",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Trello",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Asana",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Jira",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Slack",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Zoom",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Microsoft Teams",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Project Planning",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Task Management",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Document Automation",
+      "category": "Productivity Tools"
+    },
+    {
+      "name": "Robotics",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Arduino",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Raspberry Pi",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Electronics",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Circuit Design",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "CAD Design",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "AutoCAD",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "SolidWorks",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "3D Printing",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Mechanical Design",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Electrical Engineering",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "IoT Development",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "Embedded Systems",
+      "category": "Engineering & Technical"
+    },
+    {
+      "name": "English",
+      "category": "Languages"
+    },
+    {
+      "name": "Arabic",
+      "category": "Languages"
+    },
+    {
+      "name": "French",
+      "category": "Languages"
+    },
+    {
+      "name": "Spanish",
+      "category": "Languages"
+    },
+    {
+      "name": "German",
+      "category": "Languages"
+    },
+    {
+      "name": "Chinese",
+      "category": "Languages"
+    },
+    {
+      "name": "Translation",
+      "category": "Languages"
+    },
+    {
+      "name": "Technical Translation",
+      "category": "Languages"
+    },
+    {
+      "name": "Business English",
+      "category": "Languages"
+    },
+    {
+      "name": "Academic English",
+      "category": "Languages"
+    },
+    {
+      "name": "Resume Writing",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "CV Building",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Interview Preparation",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Career Planning",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Personal Branding",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "LinkedIn Optimization",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Portfolio Development",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Job Search Strategies",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Professional Networking",
+      "category": "Career & Professional Development"
+    },
+    {
+      "name": "Mentorship",
+      "category": "Career & Professional Development"
+    }
+  ]
+}
